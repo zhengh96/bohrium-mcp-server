@@ -1,0 +1,15 @@
+[project]
+name = "bohrium-mcp-server"
+version = "0.1.0"
+description = "MCP server for Bohrium Open Platform — paper search, patent search, PDF parsing, knowledge base"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+bohrium-mcp = "server:main"
