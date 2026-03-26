@@ -90,4 +90,4 @@ Returns formatted results with title, DOI, journal, date, and citation count.
 
 ## License
 
-MIT
+Apache 2.0
